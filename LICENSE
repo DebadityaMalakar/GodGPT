@@ -1,0 +1,87 @@
+SPDX-License-Identifier: LicenseRef-DPL
+
+Debaditya's Protective License (DPL)
+Version 1.0 — 2026
+Format: DPLF — Debaditya's Protective License Format
+Copyright (c) 2026 Debaditya Malakar
+
+This is a custom source-available license and is not OSI-approved.
+
+Based on the MIT License, with a network copyleft clause to prevent
+commercial exploitation without reciprocity. Intended as strong deterrence
+with clear written intent. Custom licenses carry less legal precedent than
+established ones — but clear written intent matters, and this establishes it.
+
+---
+
+GRANT OF RIGHTS
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, merge, publish, and distribute the Software for any purpose,
+subject to the conditions below.
+
+---
+
+CONDITIONS
+
+1. Attribution
+   All copies or substantial portions of the Software must retain this license
+   text and the above copyright notice.
+
+2. Network Copyleft
+   If you deploy the Software or any modified version of it to provide a
+   service to users over a network — including as part of a product, platform,
+   API, or hosted tool — you must make the complete corresponding source code
+   of your deployment publicly available under this same license. This
+   requirement applies regardless of whether the Software itself is modified.
+
+   "Complete corresponding source code" means everything needed to build and
+   run your deployment: your modifications, configuration, and any code you
+   wrote that invokes or wraps the Software.
+
+3. No Closed Commercial Exploitation
+   You may not incorporate the Software as a core component of a closed-source
+   commercial product or service without either:
+     (a) publishing the complete source of that product under this license, or
+     (b) obtaining a separate written agreement from the copyright holder.
+
+   "Core component" means the Software provides primary functionality of the
+   product or service, not merely incidental tooling or infrastructure. A
+   component is considered core if removing it would substantially reduce the
+   primary functionality or value of the system.
+
+4. Preserved Intent
+   You may not use the Software to build a functionally equivalent system and
+   distribute or sell that system under more restrictive terms than this
+   license.
+
+   A system is considered functionally equivalent if it satisfies all three of
+   the following:
+     (a) it uses multiple LLM instances configured with distinct roles or
+         behavioral profiles,
+     (b) it alternates or composes their outputs, and
+     (c) it produces a shared evolving state or artifact from that composition.
+
+---
+
+WHAT YOU CAN FREELY DO
+
+- Use this for personal projects, research, education, and experimentation
+- Fork it, modify it, build on it
+- Distribute your modifications, provided you keep this license
+- Run it locally, share sessions, publish outputs
+- Use outputs (canvas renders, session logs) under any terms you choose —
+  the license governs the software, not what it creates
+
+---
+
+DISCLAIMER
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

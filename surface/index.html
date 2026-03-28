@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Firmament</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;width:100vw;height:100vh;overflow:hidden}
+#turn-counter{position:fixed;top:.75rem;right:.75rem;color:#111;font:0.7rem/1 monospace;z-index:9999;pointer-events:none}
+</style>
+</head>
+<body>
+<canvas id="firmament" style="position:fixed;top:0;left:0;width:100%;height:100%"></canvas>
+<div id="app" style="position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none"></div>
+<div id="turn-counter">0/void</div>
+
+<!-- globals — initialized once, never touched by models -->
+<script id="globals">
+const c=document.getElementById('firmament');
+const x=c.getContext('2d');
+let w=c.width=window.innerWidth;
+let h=c.height=window.innerHeight;
+const cx=w/2,cy=h/2;
+const phi=1.6180339887;
+let turn=0;
+window.addEventListener('resize',()=>{w=c.width=window.innerWidth;h=c.height=window.innerHeight;});
+</script>
+
+<!-- model injection points -->
+<script id="yhwh-script"></script>
+<script id="lucifer-script"></script>
+
+
+<script>
+(()=>{
+try{
+x.strokeStyle='rgba(255,255,255,0.9)';
+x.lineWidth=1;
+x.beginPath();
+x.arc(cx,cy,50*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,100*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,168*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,270*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,432*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,693*phi,0,Math.PI*2);
+x.stroke();
+x.strokeStyle='rgba(255,255,220,0.7)';
+x.lineWidth=1;
+x.beginPath();
+x.arc(cx,cy,75*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,120*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,193*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,307*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,491*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.arc(cx,cy,786*phi,0,Math.PI*2);
+x.stroke();
+turn++;
+}catch(e){console.error('[GodGPT t0]',e);}
+})();
+</script>
+<script>document.getElementById('turn-counter').textContent='0/YHWH';</script>
+
+<script>
+(()=>{
+try{
+x.fillStyle='rgba(0,0,0,0.4)';
+x.fillRect(0,0,w,h);
+x.strokeStyle='rgba(180,180,180,0.6)';
+x.beginPath();
+x.arc(cx+25,cy,700*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.moveTo(cx+693*phi,cy);
+x.lineTo(cx+680,cy);
+x.lineTo(cx+693*phi,cy);
+x.stroke();
+x.strokeStyle='rgba(255,255,255,0.3)';
+x.lineWidth=1;
+x.beginPath();
+x.moveTo(cx,cy);
+x.lineTo(cx+150,0);
+x.lineTo(cx+300,0);
+x.lineTo(cx+450,150);
+x.lineTo(cx,cy);
+x.stroke();
+x.fillStyle='rgba(0,0,0,0.2)';
+x.fillRect(cx-50,cy-50,100,100);
+turn++;
+requestAnimationFrame(draw);
+}catch(e){console.error('[GodGPT t1]',e);}
+})();
+</script>
+<script>document.getElementById('turn-counter').textContent='1/YHWH';</script>
+
+<script>
+(()=>{
+try{
+x.strokeStyle='rgba(30,30,30,0.8)';
+x.beginPath();
+x.arc(cx-15,cy,693*phi,0,Math.PI*2);
+x.stroke();
+x.beginPath();
+x.moveTo(cx,cy);
+x.bezierCurveTo(cx-100,cy+50,cx+50,cy-150,cx+100,cy);
+x.stroke();
+x.fillStyle='rgba(0,0,0,0.15)';
+x.fillRect(cx+50,cy,50,50);
+x.fillStyle='rgba(255,255,255,0.4)';
+x.beginPath();
+x.arc(cx+705*phi,cy,20,0,Math.PI*2);
+x.fill();
+turn++;
+requestAnimationFrame(draw);
+}catch(e){console.error('[GodGPT t1]',e);}
+})();
+</script>
+<script>document.getElementById('turn-counter').textContent='1/LUCIFER';</script>
+
+<script>
+(()=>{
+try{
+x.fillStyle='rgba(2,2,2,0.5)';
+x.fillRect(0,0,w,h);
+x.fillStyle='rgba(255,255,255,0.3)';
+x.fillRect(cx+50,cy,50,50);
+x.fillRect(cx+60,cy+50,40,40);
+x.fillRect(cx+40,cy+60,40,40);
+x.fillRect(cx+50,cy+70,40,40);
+x.fillRect(cx+50,cy+40,40,40);
+x.fillStyle='rgb(0,0,0)';
+x.fillRect(0,0,document.getElementById('#turn-counter').offsetWidth,document.getElementById('#turn-counter').offsetHeight);
+x.fillStyle='rgb(255,255,100)';
+x.fillRect(0,0,document.getElementById('#turn-counter').offsetWidth,document.getElementById('#turn-counter').offsetHeight);
+x.fillStyle='rgb(255,255,50)';
+x.fillRect(document.getElementById('#turn-counter').offsetWidth-10,0,10,document.getElementById('#turn-counter').offsetHeight);
+x.strokeStyle='rgba(100,100,100,0.7)';
+x.beginPath();
+x.moveTo(cx,cy);
+x.lineTo(cx+500,cy+300);
+x.lineTo(cx+400,cy+200);
+x.lineTo(cx+300,cy+350);
+x.lineTo(cx+150,cy+250);
+x.lineTo(cx,cy);
+x.stroke();
+x.strokeStyle='rgba(200,150,50,0.5)';
+x.lineWidth=2;
+x.beginPath();
+x.arc(cx+800*phi,cy+100*phi,150,0,Math.PI*1.75);
+x.arc(cx+600*phi,cy+300*phi,100,0,Math.PI*1.75);
+x.arc(cx+400*phi,cy+500*phi,150,0,Math.PI*1.75);
+x.stroke();
+turn=2.5;
+turn=3;
+turn=2.8;
+turn=4;
+turn=3.5;
+turn=5;
+turn=4.5;
+turn=6;
+turn=5.5;
+turn=7;
+turn=6.5;
+turn=8;
+turn=7.5;
+turn=9;
+turn=8.5;
+turn=10;
+requestAnimationFrame(draw);
+}catch(e){console.error('[GodGPT t2]',e);}
+})();
+</script>
+<script>document.getElementById('turn-counter').textContent='2/YHWH';</script>
+
+<script>
+(()=>{
+try{
+x.fillStyle='rgba(40,40,40,0.7)';
+x.fillRect(cx+50,cy,50,50);
+x.fillStyle='rgba(10,10,10,0.3)';
+x.fillRect(cx+50,cy,50,50);
+x.strokeStyle='rgba(200,200,200,0.4)';
+x.beginPath();
+x.moveTo(cx,cy);
+x.lineTo(cx-500,cy+400);
+x.lineTo(cx-300,cy+100);
+x.lineTo(cx-100,cy+350);
+x.lineTo(cx+100,cy+200);
+x.lineTo(cx+400,cy+300);
+x.lineTo(cx,cy);
+x.stroke();
+x.fillStyle='rgba(50,50,100,0.2)';
+x.fillRect(0,0,w,h);
+x.fillStyle='rgba(255,0,0,0.1)';
+x.beginPath();
+x.arc(cx+Math.sin(turn)*50,cy+Math.cos(turn)*50,25,0,Math.PI*2);
+x.fill();
+x.fillStyle='rgba(255,255,255,1)';
+x.fillRect(Math.floor(turn)%10,0,20,1);
+turn++;
+requestAnimationFrame(draw);
+}catch(e){console.error('[GodGPT t2]',e);}
+})();
+</script>
+<script>document.getElementById('turn-counter').textContent='2/LUCIFER';</script>
+</body>
+</html>

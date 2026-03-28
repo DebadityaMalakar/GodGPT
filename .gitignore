@@ -1,0 +1,37 @@
+# Build output
+godgpt.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Temp files from atomic writes
+surface/*.tmp
+*.tmp
+
+# Session logs — contain full model output, can be large
+logs/*.jsonl
+logs/session_state.json
+logs/*_abandoned.json
+
+# Vendor — heavy, built separately
+vendor/boost/
+vendor/llama.cpp/
+vendor/*
+
+
+# VS / clang artifacts
+.cache/
+compile_commands.json
+.clangd/
+
+# Project-specific sensitive/personal files
+CLAUDE.md
+.claude/*
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
